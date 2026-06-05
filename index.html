@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to my modern developer portfolio. Explore my projects, skills, and get in touch to collaborate.">
+    <title>Alex Carter | Full Stack Developer & Creator</title>
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons for clean, modern icon library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Gradient Glows -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="main-header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-symbol">&lt;</span>Alex<span class="logo-accent">.dev</span><span class="logo-symbol">&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu-list">
+                <a href="#home" class="nav-link active" id="nav-link-home">Home</a>
+                <a href="#about" class="nav-link" id="nav-link-about">About</a>
+                <a href="#projects" class="nav-link" id="nav-link-projects">Projects</a>
+                <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+            </nav>
+            <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <i data-lucide="menu" id="toggle-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="badge" id="hero-badge">Available for Work</span>
+                    <h1 class="hero-title" id="hero-main-title">
+                        Hi, I'm <span class="gradient-text">Alex Carter</span>
+                    </h1>
+                    <h2 class="hero-subtitle" id="hero-typing-subtitle">
+                        I am a <span id="typed-text" class="typed-text"></span><span class="cursor">&nbsp;</span>
+                    </h2>
+                    <p class="hero-description" id="hero-main-description">
+                        Building premium, high-performance web applications with clean code and engaging user interfaces. Let's build something amazing together.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+                            <span>View Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="avatar-glow-ring"></div>
+                    <div class="avatar-card">
+                        <img src="assets/avatar.png" alt="Alex Carter Profile Avatar" class="avatar-img" id="avatar-image">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Overview</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info card">
+                        <h3>My Journey</h3>
+                        <p>
+                            I'm a self-driven software engineer specialized in building scalable frontend architectures and crafting smooth digital experiences. I bridge the gap between complex system design and pixel-perfect aesthetics.
+                        </p>
+                        <p>
+                            When I'm not coding, I'm contributing to open-source software, experimenting with new UI patterns, or writing articles about modern web technologies.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Years Exp.</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">200+</span>
+                                <span class="stat-label">Contributions</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-skills card">
+                        <h3>My Toolbelt</h3>
+                        <p class="skills-intro">Here are the technologies I work with daily to bring concepts to life:</p>
+                        <div class="skills-categories">
+                            <div class="skill-category">
+                                <h4>Frontend</h4>
+                                <div class="skills-list">
+                                    <span class="skill-tag"><i data-lucide="file-code"></i> HTML/CSS</span>
+                                    <span class="skill-tag"><i data-lucide="code-2"></i> JavaScript</span>
+                                    <span class="skill-tag"><i data-lucide="braces"></i> React.js</span>
+                                    <span class="skill-tag"><i data-lucide="layers"></i> TailwindCSS</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h4>Backend & Tools</h4>
+                                <div class="skills-list">
+                                    <span class="skill-tag"><i data-lucide="server"></i> Node.js</span>
+                                    <span class="skill-tag"><i data-lucide="database"></i> PostgreSQL</span>
+                                    <span class="skill-tag"><i data-lucide="git-branch"></i> Git & GitHub</span>
+                                    <span class="skill-tag"><i data-lucide="terminal"></i> Command Line</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Showcase</span>
+                    <h2 class="section-title">Featured Work</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card card" id="project-card-1">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-1.png" alt="SaaS Dashboard Preview" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Github Code">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="#" class="project-action-btn" aria-label="View Live Website">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag-badge">SaaS / Web App</span>
+                            <h3 class="project-card-title">Apex Analytics</h3>
+                            <p class="project-card-desc">
+                                A high-performance analytics dashboard featuring live data streaming, complex charts, and custom export options. Built with React and Node.js.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>React</span>
+                                <span>D3.js</span>
+                                <span>Express</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card card" id="project-card-2">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-2.png" alt="E-Commerce App Preview" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Github Code">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="#" class="project-action-btn" aria-label="View Live Website">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag-badge">E-Commerce</span>
+                            <h3 class="project-card-title">Nova Market</h3>
+                            <p class="project-card-desc">
+                                A fully responsive e-commerce application equipped with shopping cart logic, Stripe payments integration, and an admin dashboard.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>JavaScript</span>
+                                <span>CSS Grid</span>
+                                <span>Node.js</span>
+                                <span>Stripe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card card" id="project-card-3">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project-3.png" alt="Collaborative Tool Preview" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="View Github Code">
+                                    <i data-lucide="github"></i>
+                                </a>
+                                <a href="#" class="project-action-btn" aria-label="View Live Website">
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag-badge">Productivity</span>
+                            <h3 class="project-card-title">SyncTask Board</h3>
+                            <p class="project-card-desc">
+                                Real-time collaborative project management application with drag-and-drop workspace boards and instant team notifications.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>HTML5</span>
+                                <span>WebSockets</span>
+                                <span>CSS Variables</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info card">
+                        <h3>Connect with Me</h3>
+                        <p>
+                            I'm open to discussing full-time opportunities, freelance projects, or just chatting about new tech. Feel free to shoot me a message!
+                        </p>
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="icon-box"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <span class="contact-label">Email Me</span>
+                                    <a href="mailto:alex@example.com" class="contact-value">alex@example.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">San Francisco, CA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" name="message" rows="5" placeholder="Let's build something great..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                        <!-- Success Popup Message -->
+                        <div id="form-success-message" class="form-success-message hidden">
+                            <div class="success-icon"><i data-lucide="check-circle-2"></i></div>
+                            <h4>Thank You!</h4>
+                            <p>Your message has been successfully sent. I will get back to you shortly.</p>
+                            <button id="close-success-btn" class="btn btn-secondary">Send another message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Alex Carter. Built from scratch with love.</p>
+            <div class="footer-bottom-links">
+                <a href="#home">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide icons & load main script -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
